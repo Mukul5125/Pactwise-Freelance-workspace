@@ -71,7 +71,7 @@ The repository includes a Vite frontend and a TypeScript function in `api/adviso
 
 For a separate copy, the button below starts a new Vercel project by cloning the source.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMukul5125%2FPactwise-Freelance-workspace)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMukul5125%2FPactwise-Freelance-workspace&project-name=pactwise-freelance-workspace&repository-name=pactwise-workspace)
 
 ### Direct deployment
 
